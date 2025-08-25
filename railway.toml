@@ -1,0 +1,8 @@
+[build]
+builder = "dockerfile"
+dockerfilePath = "./JakePOS/Dockerfile"
+
+[deploy]
+startCommand = "dotnet", "JakePOS.dll"
+restartPolicyType = "always"
+healthcheckPath = "/health"
